@@ -1,0 +1,140 @@
+body {
+    font-family: 'Inter', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+.navbar-brand {
+    font-size: 1.5rem;
+    color: #0d47a1 !important;
+}
+.nav-link {
+    font-weight: 500;
+    color: #555 !important;
+}
+.nav-link.active {
+    color: #0d47a1 !important;
+    font-weight: 700;
+}
+.hero-section {
+    min-height: 70vh;
+    background: radial-gradient(circle at top right, #f0f7ff, #ffffff);
+    padding: 80px 0;
+}
+
+.bg-soft-blue {
+    background-color: #e7f1ff;
+}
+
+.icon-box {
+    width: 60px;
+    height: 60px;
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+}
+.about-image-wrapper {
+    max-width: 280px; 
+    padding: 10px;
+    background-color: #f8f9fa;
+    display: inline-block;
+}
+
+.profile-img-small {
+    width: 100%;
+    height: 320px; 
+    object-fit: cover;
+    border-radius: 10px;
+}
+.portfolio-img {
+    width: 100%;
+    height: 200px; 
+    object-fit: cover;
+    background-color: #eee;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+.card-body {
+    flex-grow: 1; 
+    display: flex;
+    flex-direction: column;
+}
+.activity-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.activity-card {
+    border-left: 5px solid #0d47a1 !important; 
+}
+.timeline-line {
+    position: absolute;
+    width: 2px;
+    background-color: #dee2e6;
+    top: 30px;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.timeline-dot {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    margin: 12px auto;
+    position: relative;
+    z-index: 2;
+}
+footer {
+    padding: 15px 0 !important;
+}
+
+footer p {
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+.dark-theme {
+    background-color: #121212 !important;
+    color: #ffffff !important;
+}
+
+.dark-theme .card, 
+.dark-theme .navbar, 
+.dark-theme .bg-light {
+    background-color: #1e1e1e !important;
+    color: #ffffff !important;
+}
+
+.dark-theme .text-muted, 
+.dark-theme .text-secondary {
+    color: #b0b0b0 !important;
+}
+@media (max-width: 768px) {
+    .timeline-line {
+        display: none;
+    }
+    .about-image-wrapper {
+        max-width: 220px;
+    }
+    .profile-img-small {
+        height: 250px;
+    }
+}
